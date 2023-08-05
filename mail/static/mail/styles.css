@@ -1,0 +1,20 @@
+textarea {
+    min-height: 400px!important;
+    margin-bottom: 0.5rem;
+}
+
+.card-text, .card-header, .card-title{
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.btn-outline-success, .btn-outline-danger{
+    right: 1rem;
+    top: 3rem;
+    position: absolute;
+}
+
+.card-title:has(button) {
+    padding-right: 8rem;
+}
